@@ -1,1 +1,1 @@
-Copyright (c) Pigment.Dev, All rights reserved.
+Copyright (c) [Pigment.Dev](https://Pigment.Dev/), All rights reserved.

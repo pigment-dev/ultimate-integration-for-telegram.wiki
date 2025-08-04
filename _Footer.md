@@ -1,0 +1,1 @@
+Copyright: (c) Pigment.Dev, All rights reserved.
